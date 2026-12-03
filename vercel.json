@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/((?!assets/|demo/|samples/|favicon).*)", "destination": "/index.html" }]
+}
